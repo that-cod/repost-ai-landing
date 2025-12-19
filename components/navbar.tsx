@@ -29,10 +29,10 @@ export function Navbar() {
 
                 {/* Desktop CTA */}
                 <div className="hidden md:flex items-center gap-4">
-                    <Link href="/login" className="text-sm font-medium hover:text-primary transition-colors">
+                    <Link href="https://app.repostai.io/login" className="text-sm font-medium hover:text-primary transition-colors">
                         Login
                     </Link>
-                    <Link href="/signup">
+                    <Link href="https://app.repostai.io/signup">
                         <Button variant="glow" size="sm">
                             Start Free Trial
                         </Button>
@@ -59,8 +59,8 @@ export function Navbar() {
                             <Link href="#pricing" className="text-gray-400 hover:text-white" onClick={() => setIsOpen(false)}>Pricing</Link>
                             <Link href="#faq" className="text-gray-400 hover:text-white" onClick={() => setIsOpen(false)}>FAQ</Link>
                             <div className="h-px bg-white/10 my-2" />
-                            <Link href="/login" className="block text-center text-gray-400 hover:text-white">Login</Link>
-                            <Link href="/signup" onClick={() => setIsOpen(false)}>
+                            <Link href="https://app.repostai.io/login" className="block text-center text-gray-400 hover:text-white">Login</Link>
+                            <Link href="https://app.repostai.io/signup" onClick={() => setIsOpen(false)}>
                                 <Button variant="glow" className="w-full">Start Free Trial</Button>
                             </Link>
                         </div>

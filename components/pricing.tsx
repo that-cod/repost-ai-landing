@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/button";
 import { Check } from "lucide-react";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 const plans = [
     {
@@ -75,9 +76,11 @@ export function Pricing() {
                                 ))}
                             </ul>
 
-                            <Button variant={plan.variant as any} className="w-full">
-                                {plan.cta}
-                            </Button>
+                            <Link href="https://app.repostai.io/signup" className="w-full">
+                                <Button variant={plan.variant as any} className="w-full">
+                                    {plan.cta}
+                                </Button>
+                            </Link>
                         </motion.div>
                     ))}
                 </div>

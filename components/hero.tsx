@@ -53,7 +53,7 @@ export function Hero() {
                     transition={{ duration: 0.5, delay: 0.3 }}
                     className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-20"
                 >
-                    <Link href="/signup">
+                    <Link href="https://app.repostai.io/signup">
                         <Button variant="glow" size="lg" className="h-14 px-8 text-lg">
                             Get Started for Free <ArrowRight className="ml-2 size-5" />
                         </Button>
